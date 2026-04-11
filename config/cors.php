@@ -21,7 +21,7 @@ return [
 
     'allowed_origins' => [
         'http://localhost:5173',
-        'https://your-frontend-url.netlify.app',
+        'https://task-manager-fes.netlify.app',
         'https://your-custom-domain.com',
     ],
 
